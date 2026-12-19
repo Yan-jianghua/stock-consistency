@@ -1,0 +1,22 @@
+# 个人文件，只留在本机
+DAILY-PLAN.md
+CLAUDE_HANDOFF.md
+.claude/
+AGENTS.md
+
+# 密码和密钥：只提交模板
+.env
+!.env.example
+
+#构建产物
+target/
+node_modules/
+dist/
+
+#编辑器和系统文件
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
